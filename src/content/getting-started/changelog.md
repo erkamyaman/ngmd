@@ -164,7 +164,7 @@ A full review of every component, plugin and page, tested in a real browser. Eve
 
 ## 0.1.3
 
-**LLM-friendly page actions.** Every prose route now has a "Copy Markdown" dropdown next to the existing edit / view-source icons. Five actions: copy the raw `.md` body to clipboard, copy a permalink to the raw `.md`, open in GitHub, or open the page in ChatGPT or Claude with a one-shot prompt. Pattern mirrors `react.dev` and the PrimeNG docs. Backed by a new `raw-md.plugin.ts` Vite plugin that serves the literal markdown at `<route>.md` in dev (middleware) and emits the same files as static assets in production. So `https://ngmd.netlify.app/concepts/theming.md` returns clean markdown for any LLM agent following the link.
+**LLM-friendly page actions.** Every prose route now has a "Copy Markdown" dropdown next to the existing edit / view-source icons. Five actions: copy the raw `.md` body to clipboard, copy a permalink to the raw `.md`, open in GitHub, or open the page in ChatGPT or Claude with a one-shot prompt. Pattern mirrors `react.dev` and the PrimeNG docs. Backed by a new `raw-md.plugin.ts` Vite plugin that serves the literal markdown at `<route>.md` in dev (middleware) and emits the same files as static assets in production. So `https://ngmd.erkamyaman.dev/concepts/theming.md` returns clean markdown for any LLM agent following the link.
 
 **Search favorites.** Star any recent in the Cmd+K palette to pin it. Favorites render above recents in a dedicated section, persist across sessions in `localStorage`, and survive the `Clear` action on recents. The X on a favourite row removes it from history entirely (the simplest way to drop a pinned entry). Pattern mirrors adev's recent / favorites split. `SearchService` exposes `favorites` and `recents` as derived signals plus `toggleFavorite(url)`, `removeFromHistory(url)`, and `clearRecents()` methods so any future UI shell can consume the same data.
 
@@ -344,7 +344,7 @@ Two agent skills shipped under `skills/` (`ngmd-new-site` and `ngmd-authoring`),
 
 <ngmd-card-grid columns="2">
   <ngmd-card icon="rocket" title="Distribution">
-    <code>create-ngmd</code> on npm. Scaffold with <code>pnpm create ngmd&#64;latest my-docs</code> (also <code>npm</code>, <code>yarn</code>, <code>bun</code>). Live at <a href="https://ngmd.netlify.app" target="_blank" rel="noopener noreferrer">ngmd.netlify.app</a>.
+    <code>create-ngmd</code> on npm. Scaffold with <code>pnpm create ngmd&#64;latest my-docs</code> (also <code>npm</code>, <code>yarn</code>, <code>bun</code>). Live at <a href="https://ngmd.erkamyaman.dev" target="_blank" rel="noopener noreferrer">ngmd.erkamyaman.dev</a>.
   </ngmd-card>
   <ngmd-card icon="box" title="Authoring">
     Seventeen Angular components under <code>src/app/ui/</code>. Code fences gained <code>file="..."</code> imports, <code>group="..."</code> tabs, <code>{1,3-5}</code> line highlighting, and <code>*Keyword</code> auto-linking.

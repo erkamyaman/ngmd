@@ -258,7 +258,7 @@ async function main() {
     if (process.cwd() !== workspaceRoot) console.log(`  ${c.cyan}cd${c.reset} ${workspaceRoot}`);
     console.log(`  ${c.cyan}${install}${c.reset}`);
     console.log(`  ${c.cyan}${nx} serve ${name}${c.reset}\n`);
-    console.log(`${c.dim}Docs:${c.reset} https://ngmd.netlify.app/stack/nx`);
+    console.log(`${c.dim}Docs:${c.reset} https://ngmd.erkamyaman.dev/stack/nx`);
     console.log(`${c.dim}Issues:${c.reset} https://github.com/erkamyaman/ngmd/issues\n`);
     return;
   }
@@ -268,7 +268,7 @@ async function main() {
   console.log(`  ${c.cyan}cd${c.reset} ${name}`);
   console.log(`  ${c.cyan}${install}${c.reset}`);
   console.log(`  ${c.cyan}${dev}${c.reset}\n`);
-  console.log(`${c.dim}Docs:${c.reset} https://ngmd.netlify.app`);
+  console.log(`${c.dim}Docs:${c.reset} https://ngmd.erkamyaman.dev`);
   console.log(`${c.dim}Issues:${c.reset} https://github.com/erkamyaman/ngmd/issues\n`);
 }
 

@@ -1,6 +1,6 @@
 <h1 align="center">
-  <a href="https://ngmd.netlify.app" target="_blank" rel="noopener noreferrer">
-    <img src="https://ngmd.netlify.app/logo-mark.svg" alt="" height="72" align="absmiddle" />
+  <a href="https://ngmd.erkamyaman.dev" target="_blank" rel="noopener noreferrer">
+    <img src="https://ngmd.erkamyaman.dev/logo-mark.svg" alt="" height="72" align="absmiddle" />
   </a>
   &nbsp;NgMd
 </h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ngmd.netlify.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+  <a href="https://ngmd.erkamyaman.dev" target="_blank" rel="noopener noreferrer">Live demo</a>
   &nbsp;·&nbsp;
   <a href="https://www.npmjs.com/package/create-ngmd" target="_blank" rel="noopener noreferrer">npm</a>
   &nbsp;·&nbsp;
@@ -50,7 +50,7 @@ pnpm install
 pnpm nx serve docs
 ```
 
-Use `--directory <dir>` for another folder and `--no-nx` for a standalone project. Details in [Nx Monorepos](https://ngmd.netlify.app/stack/nx).
+Use `--directory <dir>` for another folder and `--no-nx` for a standalone project. Details in [Nx Monorepos](https://ngmd.erkamyaman.dev/stack/nx).
 
 ## Authoring model
 
@@ -60,9 +60,9 @@ The fork: prose in markdown, authoring components in TypeScript. The dual-pipeli
 
 ## What's in the box
 
-Site frame, palette, prev/next footer, edit-on-github, heading anchors, shiki dual-theme, fuchsia accent. Build-time link guards, sitemap, page-meta plugin. Relative `.md` links (`[Theming](./theming.md)`) that work on GitHub and on the site. Page title, description and social tags filled from `ngmd.config.ts`. Authoring components and code-fence affordances (`*Keyword` auto-linking, ` ```ts file="..." ` imports, group tabs, line highlighting). [Agent skills](https://ngmd.netlify.app/ai/agent-skills) for Claude Code / Gemini CLI / Antigravity so coding agents already know the conventions.
+Site frame, palette, prev/next footer, edit-on-github, heading anchors, shiki dual-theme, fuchsia accent. Build-time link guards, sitemap, page-meta plugin. Relative `.md` links (`[Theming](./theming.md)`) that work on GitHub and on the site. Page title, description and social tags filled from `ngmd.config.ts`. Authoring components and code-fence affordances (`*Keyword` auto-linking, ` ```ts file="..." ` imports, group tabs, line highlighting). [Agent skills](https://ngmd.erkamyaman.dev/ai/agent-skills) for Claude Code / Gemini CLI / Antigravity so coding agents already know the conventions.
 
-Full feature list and live demos at <a href="https://ngmd.netlify.app" target="_blank" rel="noopener noreferrer">ngmd.netlify.app</a>.
+Full feature list and live demos at <a href="https://ngmd.erkamyaman.dev" target="_blank" rel="noopener noreferrer">ngmd.erkamyaman.dev</a>.
 
 ## Stack
 
@@ -84,9 +84,9 @@ v0. Core (markdown rendering, theming, navigation, site frame, authoring compone
 
 ## Community
 
-- [Get help](https://ngmd.netlify.app/help/get-help) — issues, discussions, paid support
-- [Contribute](https://ngmd.netlify.app/help/contribute) — guidelines and where to start, full notes in [CONTRIBUTING.md](./CONTRIBUTING.md)
-- [Sponsor](https://ngmd.netlify.app/help/sponsor) — back the project on GitHub Sponsors
+- [Get help](https://ngmd.erkamyaman.dev/help/get-help) — issues, discussions, paid support
+- [Contribute](https://ngmd.erkamyaman.dev/help/contribute) — guidelines and where to start, full notes in [CONTRIBUTING.md](./CONTRIBUTING.md)
+- [Sponsor](https://ngmd.erkamyaman.dev/help/sponsor) — back the project on GitHub Sponsors
 
 ## License
 

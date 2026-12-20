@@ -10,7 +10,7 @@ Availability:
 
 - npm: `ngmd`, `ng-md`, `@ngmd/*` scope — all free
 - GitHub: no Angular-related collisions
-- Deployed: [ngmd.netlify.app](https://ngmd.netlify.app) (May 2026)
+- Deployed: [ngmd.erkamyaman.dev](https://ngmd.erkamyaman.dev) (May 2026)
 - Custom domain: `ngmd.dev` available for future migration
 
 ## Current status (v0 built)
@@ -186,7 +186,7 @@ src/
 
 ## Open questions
 
-- Whether to register `ngmd.dev` as a custom domain (currently on `ngmd.netlify.app`)
+- Whether to register `ngmd.dev` as a custom domain (currently on `ngmd.erkamyaman.dev`)
 - License (likely MIT)
 - Repo location (personal or new org)
 - Branding direction (logo, color palette)

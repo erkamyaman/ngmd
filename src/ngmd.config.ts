@@ -164,7 +164,7 @@ const config: NgmdConfig = {
     description:
       'Modern Angular docs-site starter built on AnalogJS, Vite, and Tailwind. Drop a markdown file, get a route.',
     tagline: 'Angular docs starter',
-    url: 'https://ngmd.netlify.app',
+    url: 'https://ngmd.erkamyaman.dev',
     githubUrl: 'https://github.com/erkamyaman/ngmd',
   },
 
@@ -237,7 +237,7 @@ const config: NgmdConfig = {
   // opens its deployment in a new tab.
   versions: {
     self: 'v0.5.2',
-    list: [{label: 'v0.5.2', url: 'https://ngmd.netlify.app', status: 'current'}],
+    list: [{label: 'v0.5.2', url: 'https://ngmd.erkamyaman.dev', status: 'current'}],
   },
 };
 

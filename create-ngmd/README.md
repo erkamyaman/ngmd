@@ -4,7 +4,7 @@
 
 Scaffold a new [NgMd](https://github.com/erkamyaman/ngmd) docs project.
 
-Live demo: [ngmd.netlify.app](https://ngmd.netlify.app)
+Live demo: [ngmd.erkamyaman.dev](https://ngmd.erkamyaman.dev)
 
 ```bash
 pnpm create ngmd@latest my-docs
@@ -64,7 +64,7 @@ pnpm install
 pnpm nx serve docs
 ```
 
-The app gets a `project.json` with `build`, `serve`, `test` and `typecheck` targets (the same AnalogJS executors as `nx g @analogjs/platform:application`), and its dependencies go to the workspace root `package.json`. Versions the workspace already has are kept and listed. Pass `--no-nx` to get a standalone project anyway, or `--nx` to fail when no `nx.json` is found. See [Nx Monorepos](https://ngmd.netlify.app/stack/nx).
+The app gets a `project.json` with `build`, `serve`, `test` and `typecheck` targets (the same AnalogJS executors as `nx g @analogjs/platform:application`), and its dependencies go to the workspace root `package.json`. Versions the workspace already has are kept and listed. Pass `--no-nx` to get a standalone project anyway, or `--nx` to fail when no `nx.json` is found. See [Nx Monorepos](https://ngmd.erkamyaman.dev/stack/nx).
 
 Inside a monorepo, keep the scaffolded `.prettierrc.json` and `.prettierignore` in the NgMd folder. Otherwise the root Prettier config reformats NgMd's files (bracket spacing, for example) and they drift from upstream.
 

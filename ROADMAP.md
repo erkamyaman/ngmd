@@ -124,7 +124,7 @@ Currently negligible. Add:
 
 ### 3.2 Lighthouse pass
 
-Target ≥95 on perf, a11y, best-practices, SEO on the deployed `ngmd.netlify.app`. Tighten:
+Target ≥95 on perf, a11y, best-practices, SEO on the deployed `ngmd.erkamyaman.dev`. Tighten:
 
 - Bundle size budget (currently ~258 kB gzipped on the index route).
 - Lazy-load Shiki language chunks (largely already done).
