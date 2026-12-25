@@ -82,6 +82,10 @@ Full feature list and live demos at <a href="https://ngmd.erkamyaman.dev" target
 
 v0. Core (markdown rendering, theming, navigation, site frame, authoring components, build pipeline), Cmd+K search with an opt-in Algolia adapter, a version switcher, and an API reference scaffold are in place. The path to 1.0 is in [ROADMAP.md](./ROADMAP.md).
 
+## Prior art
+
+The [Angular documentation site](https://angular.dev/), [VitePress](https://vitepress.dev/), [Starlight](https://starlight.astro.build/), [Nextra](https://nextra.site/) and [Docusaurus](https://docusaurus.io/) informed our [feature backlog](BACKLOG.md). We looked at how those projects handle navigation, code examples and Markdown. The [design notes](PLAN.md) explain why NgMd keeps prose in Markdown and interactive examples in Angular components.
+
 ## Community
 
 - [Get help](https://ngmd.erkamyaman.dev/help/get-help) — issues, discussions, paid support
